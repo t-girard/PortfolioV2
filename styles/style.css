@@ -760,6 +760,58 @@ header nav {
     .v-content h3 { font-size: 4.5vw; }
     .v-content p { font-size: 3.5vw; }
     .v-date { font-size: 3.5vw; }
+
+    /* Titres des colonnes avant l'ouverture */
+    .column-header h1 {
+        font-size: 7vw;
+    }
+
+    /* Élargissement des zones de texte (65% c'est trop petit sur mobile) */
+    .projetPage > article,
+    #infosContainer p {
+        width: 90%;
+    }
+
+    /* Titres dans les pages de détail */
+    .projetPage h1 {
+        font-size: 7vw;
+    }
+    .gallery-title {
+        font-size: 5vw;
+    }
+
+    /* Paragraphes de texte */
+    .projetPage p,
+    #infosContainer p {
+        font-size: 4vw; /* On passe de 1.2vw à 4vw */
+    }
+
+    /* Ajustement des boutons pour être cliquables avec le doigt */
+    .bouton-telecharger,
+    .bouton-ensavoirplus,
+    .btnRetour {
+        font-size: 3.5vw;
+        min-width: 40vw;
+        padding: 12px 10px;
+        height: auto;
+    }
+
+    /* Ajustement des cartes "Projets" dans la liste principale */
+    .projet {
+        flex-direction: column; /* Empile l'image et le texte verticalement */
+        width: 85%;
+        text-align: center;
+    }
+    .projet img {
+        width: 70vw;
+        margin: 15px 0;
+    }
+    .square img {
+        width: 40vw; /* Les logos carrés prennent un peu moins de place */
+    }
+    .projet > div {
+        width: 100%;
+    }
 }
 
 .hidden{
