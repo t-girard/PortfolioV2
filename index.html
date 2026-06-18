@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Thomas GIRARD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <script src="script.js" defer></script>
+</head>
+<body id="mainBody">
+    <canvas id="backgroundLines"></canvas>
+    
+    <header>
+        <nav>
+            <div class="titreNav">
+                <a href="index.html" id="homeLink"><p>Thomas GIRARD · Etudiant en BUT informatique</p></a>
+            </div>
+            <button class="languageButton" id="langBtn">FR<span class="fi fi-fr"></span></button>
+            <a href="./ENG/indexEN.html" class="languageLink" id="langLink">EN<span class="fi fi-gb"></span></a>
+        </nav>
+    </header>
+
+    <main class="indexContainer" data-anim="fade">
+        <!-- 1. PROJETS -->
+        <div id="indexProjet" class="column">
+            <div class="column-header"><h1>Mes projets</h1></div>
+            <div class="section-content">
+                <a href="#" class="btn-nav btnLeft" data-target="indexParcours"><i class="fa fa-arrow-left"></i></a>
+                <a href="#" class="btn-nav btnRight" data-target="indexInfos"><i class="fa fa-arrow-right"></i></a>
+                
+                <section id="projetsContainer">
+                    <h1>Mes projets</h1>
+                    <article class="projet articleR">
+                        <div>
+                            <h1>Site Capgemini</h1>
+                            <div class="margin-bottom15px">
+                                <a href="https://t-girard.github.io/Capgemini_Site/" class="bouton-telecharger" target="_blank">Voir le projet</a>
+                                <button class="bouton-ensavoirplus">En savoir plus</button>
+                            </div>
+                        </div>
+                        <img src="./ressources/img/capgemini_img.png" alt="Capgemini">
+                    </article>
+                    <article class="projet articleL">
+                        <img src="./ressources/img/alten_img.png" alt="Alten">
+                        <div>
+                            <h1>Site Alten</h1>
+                            <div class="margin-bottom15px">
+                                <a href="https://t-girard.github.io/Alten_Site/main.html" class="bouton-telecharger" target="_blank">Voir le projet</a>
+                                <button class="bouton-ensavoirplus">En savoir plus</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="projet articleR">
+                        <div>
+                            <h1>Jeu Pong</h1>
+                            <div class="margin-bottom15px">
+                                <a href="https://t-girard.github.io/Pong/pong.html" class="bouton-telecharger" target="_blank"><span>Voir le projet</span></a>
+                                <button class="bouton-ensavoirplus"><span>En savoir plus</span></button>
+                            </div>
+                        </div>
+                        <img src="./ressources/img/pong_img.png" alt="Pong">
+                    </article>
+                    <article class="projet articleL square">
+                        <img src="./ressources/img/proxizen_logo.png" alt="Proxizen">
+                        <div>
+                            <h1>Proxizen</h1>
+                            <div class="margin-bottom15px">
+                                <a href="https://github.com/t-girard/Proxizen" class="bouton-telecharger" target="_blank">Voir le projet</a>
+                                <button class="bouton-ensavoirplus">En savoir plus</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="projet articleR">
+                        <div>
+                            <h1>tpAPI</h1>
+                            <div class="margin-bottom15px">
+                                <a href="https://t-girard.github.io/tpAPI/" class="bouton-telecharger" target="_blank"><span>Voir le projet</span></a>
+                                <button class="bouton-ensavoirplus"><span>En savoir plus</span></button>
+                            </div>
+                        </div>
+                        <img src="./ressources/img/tpapi_img.PNG" alt="TP API">
+                    </article>
+                    <article class="projet articleL square">
+                        <img src="./ressources/img/gvent_logo.png" alt="Gvent">
+                        <div>
+                            <h1>Gvent</h1>
+                            <div class="margin-bottom15px">
+                                <a href="https://github.com/t-girard/Gvent" class="bouton-telecharger" target="_blank">Voir le projet</a>
+                                <button class="bouton-ensavoirplus">En savoir plus</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="projet articleR square">
+                        <div>
+                            <h1>Carnet de suivi de stages</h1>
+                            <div class="margin-bottom15px">
+                                <a href="https://github.com/t-girard/Carnet-de-suivi-de-stages" class="bouton-telecharger" target="_blank"><span>Voir le projet</span></a>
+                                <button class="bouton-ensavoirplus"><span>En savoir plus</span></button>
+                            </div>
+                        </div>
+                        <img src="./ressources/img/carnet_de_stage_accueil.PNG" alt="Carnet de suivi de stages">
+                    </article>
+                </section>
+                <section id="capgeminiContainer" class="hidden projetPage">
+                    <article id="capgeminiPage">
+                        <button class="btnRetour">MES PROJETS</button>
+                        <h1>Site Capgemini</h1>
+                        <p>Ce site a été réalisé en groupe de 3 personnes dans le cadre d'un projet pour le BUT Informatique.
+                        On a fait ce site avec l'objectif de proposer une nouvelle version du site de l'entreprise Capgemini. <br>
+                        J'ai réalisé toute les pages de la section "Nous rejoindre" et apporté mon aide pour la page principale et le design graphique du site. <br>
+                        J'ai utilisé les languages HTML et CSS pour réaliser ce site et un peu de JavaScript. <br>
+                        Ce projet m'a apporté de nouvelles connaissances en développement web et m'a appris que réaliser un site web en groupe nécessite une bonne organisation et répartition du travail.
+                        Ce projet m'a aussi appris que savoir bien présenter son travail à l'oral n'est pas une tâche facile. <br>
+                        Vous pouvez aussi visiter le site en cliquant sur le bouton juste en dessous.</p>
+                        <div class="tech-logos">
+                            <i class="devicon-html5-plain" title="HTML5"></i>
+                            <i class="devicon-css3-plain" title="CSS3"></i>
+                            <i class="devicon-javascript-plain" title="JavaScript"></i>
+                            <i class="devicon-vscode-plain" title="VS Code"></i>
+                        </div>
+                        <div>
+                            <a href="https://t-girard.github.io/Capgemini_Site/" class="bouton-telecharger" target="_blank">Voir le projet</a>
+                        </div>
+                    </article>
+                </section>
+                <section id="altenContainer" class="hidden projetPage">
+                    <article id="altenPage">
+                        <button class="btnRetour">MES PROJETS</button>
+                        <h1>Site Alten</h1>
+                        <p>Ce site a été réalisé en groupe de 4 personnes dans le cadre d'un projet pour le BUT Informatique.
+                        On a fait ce site avec l'objectif de proposer une nouvelle version du site de l'entreprise Alten. <br>
+                        J'ai réalisé la page principale et le logo. <br>
+                        Ce projet m'a permis d'approfondir mes connaissances en développement web surtout pour la partie front-end et le responsive design. <br>
+                        Vous pouvez aussi visiter le site en cliquant sur le bouton juste en dessous.</p>
+                        <div class="tech-logos">
+                            <i class="devicon-html5-plain" title="HTML5"></i>
+                            <i class="devicon-css3-plain" title="CSS3"></i>
+                            <i class="devicon-javascript-plain" title="JavaScript"></i>
+                            <i class="devicon-vscode-plain" title="VS Code"></i>
+                        </div>
+                        <div>
+                            <a href="https://t-girard.github.io/Alten_Site/main.html" class="bouton-telecharger" target="_blank">Voir le projet</a>
+                        </div>
+                    </article>
+                </section>
+                <section id="pongContainer" class="hidden projetPage">
+                    <article id="pongPage">
+                        <button class="btnRetour">MES PROJETS</button>
+                        <h1>Jeu Pong</h1>
+                        <p>Ce site a été réalisé seul dans le cadre d'un projet pour le BUT Informatique.
+                        L'objectif était de faire un jeu en site web. <br>
+                        Le site est fortement inspiré du célèbre jeu video "Pong" sorti en 1972. <br>
+                        Ce projet m'a beaucoup appris, notamment à utiliser javascript pour des animations. <br>
+                        J'ai aussi découvert différentes facettes de la création de jeu vidéo comme le design, le gameplay ou encore la résolution de bug. <br>
+                        J'ai tout fait moi même y compris le design du site. <br>
+                        Vous pouvez aussi visiter le site et jouer en cliquant sur le bouton juste en dessous.</p>
+                        <div class="tech-logos">
+                            <i class="devicon-javascript-plain" title="JavaScript"></i>
+                            <i class="devicon-html5-plain" title="HTML5"></i>
+                            <i class="devicon-css3-plain" title="CSS3"></i>
+                            <i class="devicon-vscode-plain" title="VS Code"></i>
+                        </div>
+                        <div>
+                            <a href="https://t-girard.github.io/Pong/pong.html" class="bouton-telecharger" target="_blank">Voir le projet</a>
+                        </div>
+                    </article>
+                </section>
+                <section id="proxizenContainer" class="hidden projetPage">
+                    <article id="proxizenPage">
+                        <button class="btnRetour">MES PROJETS</button>
+                        <h1>Proxizen</h1>
+                        <p>Proxizen est un projet de développement logiciel réalisé en groupe de 6 personnes dans le cadre du BUT Informatique. 
+                        L'objectif était de créer une application destinée à faciliter la vie des aidants accompagnant des personnes atteintes de la maladie d’Alzheimer. <br>
+                        Pour ce faire, nous avons cherché à centraliser et organiser les informations importantes, <br>
+                        suivre les activités quotidiennes, et fournir des outils d’assistance adaptés aux besoins des utilisateurs. <br>
+                        J'ai réalisé la section des documents qui comprend le stockage, le téléchargement et l'affichage des documents. <br>
+                        Cette section est très importante car elle permet aux aidants de stocker et d'accéder facilement aux documents importants liés à la personne qu'ils accompagnent. <br>
+                        Ces documents sont stockés dans une base de données et sont accessibles via l'application. <br>
+                        J'ai aussi aidé à la réalisation de la partie front-end du site et au choix des critères ergonomiques à prioriser. <br>
+                        Vous pouvez aussi visiter le github du projet en cliquant sur le bouton juste en dessous.</p>
+                        <div class="tech-logos">
+                            <i class="devicon-html5-plain" title="HTML5"></i>
+                            <i class="devicon-css3-plain" title="CSS3"></i>
+                            <i class="devicon-laravel-plain" title="Laravel"></i>
+                            <i class="devicon-php-plain" title="PHP"></i>
+                        </div>
+                        <h2 class="gallery-title">Aperçu de l'application</h2>
+                        <div class="project-gallery">
+                            <img src="./ressources/img/screenshots/proxizen/home.png" alt="Accueil Proxizen" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/calendrier.png" alt="Calendrier" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/contacts.png" alt="Contacts" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/document.png" alt="Documents" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/profils.png" alt="Profils Aidés" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/notifications.png" alt="Notifications" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/settings.png" alt="Paramètres" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/login.png" alt="Connexion" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/register.png" alt="Inscription" class="gallery-img">
+                            <img src="./ressources/img/screenshots/proxizen/mail_recup_password.png" alt="Email de récupération" class="gallery-img">
+                        </div>
+                        <div>
+                            <a href="https://github.com/t-girard/Proxizen" class="bouton-telecharger" target="_blank">Voir le dépot Github</a>
+                        </div>
+                    </article>
+                </section>
+                <section id="carnetContainer" class="hidden projetPage">
+                    <article id="carnetPage">
+                        <button class="btnRetour">MES PROJETS</button>
+                        <h1>Carnet de suivi de stages</h1>
+                        <p>Le carnet de suivi de stages est un projet réalisé en groupe de 6 personnes dans le cadre du BUT Informatique. 
+                        L'objectif était d'améliorer un outil permettant de gérer le suivi des stages des étudiants. <br>
+                        Nous avons du réaliser un travail de retroconception pour comprendre le fonctionnement de l'outil et identifier les améliorations possibles. <br>
+                        Cet outil est divisé en deux parties : une partie pour le professeur accessible via une interface web dédiée et une partie pour l'étudiant accessible via une application mobile. <br>
+                        J'ai réalisé la partie mobile de l'application pour les étudiants. <br>
+                        Cette partie permet aux étudiants de gérer leur suivi de stage, de consulter les informations relatives à leur stage et de d'indiquer leurs avancées. <br>
+                        J'ai réalisé à la fois le front-end et le back-end de l'application. <br>
+                        Vous pouvez aussi visiter le github du projet en cliquant sur le bouton juste en dessous.</p>
+                        <div class="tech-logos">
+                            <i class="devicon-java-plain" title="Java"></i>
+                            <i class="devicon-xml-plain" title="XML"></i>
+                            <i class="devicon-androidstudio-plain" title="Android Studio"></i>
+                        </div>
+                        <h2 class="gallery-title">Aperçu de l'application</h2>
+                        <div class="project-gallery">
+                            <img src="./ressources/img/screenshots/carnet-de-stage/mobile/carnet_de_stage_accueil.PNG" alt="Accueil Gvent" class="gallery-img">
+                            <img src="./ressources/img/screenshots/carnet-de-stage/mobile/login.PNG" alt="archives" class="gallery-img">
+                            <img src="./ressources/img/screenshots/carnet-de-stage/mobile/candidatures.PNG" alt="budget" class="gallery-img">
+                            <img src="./ressources/img/screenshots/carnet-de-stage/mobile/offres.PNG" alt="progression" class="gallery-img">
+                            <img src="./ressources/img/screenshots/carnet-de-stage/mobile/offre.PNG" alt="progression" class="gallery-img">
+                        </div>
+                        <div>
+                            <a href="https://github.com/t-girard/Carnet-de-suivi-de-stages" class="bouton-telecharger" target="_blank">Voir le dépôt Github</a>
+                        </div>
+                    </article>
+                </section>
+                <section id="gventContainer" class="hidden projetPage">
+                    <article id="gventPage">
+                        <button class="btnRetour">MES PROJETS</button>
+                        <h1>Gvent</h1>
+                        <p>Gvent est un projet réalisé en groupe de 5 personnes dans le cadre du BUT Informatique. 
+                        L'objectif était de créer une application de gestion d'événements de jeux vidéos. <br>
+                        Le projet devait être mené dans un temps limité, ce qui nous a poussés à organiser efficacement notre travail et à structurer le développement. <br>
+                        L’objectif principal était de concevoir une application claire, fonctionnelle et pensée pour faciliter la gestion et le suivi d’événements vidéoludiques. <br>
+                        J'ai participé à la conception et au développement de l'interface utilisateur par la création de maquettes. <br>
+                        J'ai aussi participé au développement de l'application par l'ajout de fonctionnalités et la résolution de bugs. <br>
+                        Vous pouvez aussi visiter le github du projet en cliquant sur le bouton juste en dessous.</p>
+                        <div class="tech-logos">
+                            <i class="devicon-javafx-plain" title="JavaFX"></i>
+                            <i class="devicon-java-plain" title="Java"></i>
+                            <i class="devicon-intellij-plain" title="IntelliJ IDEA"></i>
+                        </div>
+                        <h2 class="gallery-title">Aperçu de l'application</h2>
+                        <div class="project-gallery">
+                            <img src="./ressources/img/screenshots/gvent/accueil.PNG" alt="Accueil Gvent" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/archives.PNG" alt="archives" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/budget.PNG" alt="budget" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/editIntervenant.PNG" alt="editIntervenant" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/editLieu.PNG" alt="editLieu" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/editStand.PNG" alt="editStand" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/editZone.PNG" alt="editZone" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/infos.PNG" alt="infos" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/menuCom.PNG" alt="menuCom" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/menuIntervenants.PNG" alt="menuIntervenants" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/menuLieu.PNG" alt="menuLieu" class="gallery-img">
+                            <img src="./ressources/img/screenshots/gvent/menuLieuBis.PNG" alt="menuLieuBis" class="gallery-img">
+                        </div>
+                        <div>
+                            <a href="https://github.com/t-girard/Gvent" class="bouton-telecharger" target="_blank">Voir le dépôt Github</a>
+                        </div>
+                    </article>
+                </section>
+                <section id="tpapiContainer" class="hidden projetPage">
+                    <article id="tpapiPage">
+                        <button class="btnRetour">MES PROJETS</button>
+                        <h1>TP API</h1>
+                        <p>le tp API est un projet réalisé en duo dans le cadre du BUT Informatique. 
+                        L'objectif était de créer un site web utilisant une API. <br>
+                        Ce projet m'a permis de découvrir l'utilisation des API et de comprendre comment récupérer ses données et les afficher sur un site web. <br>
+                        J'ai développé la partie frontend du site, la gestion des favoris et le filtrage des recherches par catégories. <br>
+                        Vous pouvez aussi visiter le site web du projet en cliquant sur le bouton juste en dessous.</p>
+                        <div class="tech-logos">
+                            <i class="devicon-javascript-plain" title="JavaScript"></i>
+                            <i class="devicon-html5-plain" title="HTML5"></i>
+                            <i class="devicon-css3-plain" title="CSS3"></i>
+                        </div>
+                        <div>
+                            <a href="https://t-girard.github.io/tpAPI/" class="bouton-telecharger" target="_blank">Voir le projet</a>
+                        </div>
+                    </article>
+                </section>
+            </div>
+        </div>
+
+        <!-- 2. INFOS -->
+        <div id="indexInfos" class="column">
+            <div class="column-header"><h1>Mes informations</h1></div>
+            <div class="section-content">
+                <a href="#" class="btn-nav btnLeft" data-target="indexProjet"><i class="fa fa-arrow-left"></i></a>
+                <a href="#" class="btn-nav btnRight" data-target="indexParcours"><i class="fa fa-arrow-right"></i></a>
+                
+                <section id="infosContainer">
+                    <h1>Mes informations</h1>
+                    <article>
+                        <p>Bonjour, je suis Thomas GIRARD, étudiant en BUT Informatique. 
+                        Je suis un passionné de programmation depuis le collège j'aimerais devenir développeur de logiciels ou de jeux vidéo. <br>
+                        Je suis titulaire d'un Bacalauréat de sciences et technologies de l'industrie et du développement durable. <br>
+                        Je suis aussi un passionné de football et de jeux de sociétés. Je fais partie de deux associations de jeux de sociétés.
+                        J'ai aussi lu énormément de livres durant mon enfance et en grande partie de l'heroic fantasy qui est mon genre préféré. <br>
+                        Je suis plutôt à l'aise en anglais et j'ai quelques bases en espagnol. <br>
+                        Mon adresse mail pour me contacter : thomas.girard@etu.univ-grenoble-alpes.fr <br>
+                        Vous pouvez trouver mon CV juste en dessous.</p>
+                        <div id="CVContainer">
+                            <a href="./ressources/CVThomasGIRARD.pdf" class="bouton-telecharger" download>Mon CV</a>
+                        </div>
+                    </article>
+                </section>
+            </div>
+        </div>
+
+        <!-- 3. PARCOURS -->
+        <div id="indexParcours" class="column">
+            <div class="column-header"><h1>Mon parcours</h1></div>
+            <div class="section-content">
+                <a href="#" class="btn-nav btnLeft" data-target="indexInfos"><i class="fa fa-arrow-left"></i></a>
+                <a href="#" class="btn-nav btnRight" data-target="indexProjet"><i class="fa fa-arrow-right"></i></a>
+                
+                <div id="mainParcours">
+                    <h1>Mon parcours</h1>
+                    
+                    <div class="vertical-timeline">
+                        <!-- Axe central -->
+                        <div class="timeline-line"></div>
+
+                        <!-- Expérience 1 (Scolaire - Droite) -->
+                        <div class="v-item right">
+                            <div class="v-dot"><i class="fa fa-graduation-cap"></i></div>
+                            <div class="v-date">2016 - 2020</div>
+                            <div class="v-content">
+                                <h3>Collège Sacré-Coeur</h3>
+                                <p>Annonay</p>
+                            </div>
+                        </div>
+
+                        <!-- Expérience 2 (Pro - Gauche) -->
+                        <div class="v-item left">
+                            <div class="v-dot"><i class="fa fa-briefcase"></i></div>
+                            <div class="v-date">2020</div>
+                            <div class="v-content">
+                                <h3>Centum Adetel Group</h3>
+                                <p>Stage • Lyon (1 semaine)</p>
+                            </div>
+                        </div>
+
+                        <!-- Expérience 3 (Scolaire - Droite) -->
+                        <div class="v-item right">
+                            <div class="v-dot"><i class="fa fa-graduation-cap"></i></div>
+                            <div class="v-date">2020 - 2023</div>
+                            <div class="v-content">
+                                <h3>Lycée Saint-Denis</h3>
+                                <p>Bac STI2D (mention Bien) • Annonay</p>
+                            </div>
+                        </div>
+
+                        <!-- Expérience 4 (Pro - Gauche) -->
+                        <div class="v-item left">
+                            <div class="v-dot"><i class="fa fa-briefcase"></i></div>
+                            <div class="v-date">2022</div>
+                            <div class="v-content">
+                                <h3>Horticole Les Charmes</h3>
+                                <p>Saisonnier • Anneyron (2 semaines)</p>
+                            </div>
+                        </div>
+
+                        <div class="v-item left">
+                            <div class="v-dot"><i class="fa fa-briefcase"></i></div>
+                            <div class="v-date">2023 - 2024</div>
+                            <div class="v-content">
+                                <h3>Safari de Peaugres</h3>
+                                <p>Saisonnier • Peaugres (8 semaines au total)</p>
+                            </div>
+                        </div>
+
+                        <!-- Expérience 5 (Scolaire - Droite - ACTIF) -->
+                        <div class="v-item right active">
+                            <div class="v-dot"><i class="fa fa-graduation-cap"></i></div>
+                            <div class="v-date">2023 - 2026</div>
+                            <div class="v-content">
+                                <h3>BUT Informatique</h3>
+                                <p>IUT de Grenoble</p>
+                            </div>
+                        </div>
+
+                        <!-- Expérience 6 (Pro - Gauche) -->
+                        <div class="v-item left">
+                            <div class="v-dot"><i class="fa fa-briefcase"></i></div>
+                            <div class="v-date">2026</div>
+                            <div class="v-content">
+                                <h3>HESS Digital</h3>
+                                <p>Stage • Bougé-Chambalud (8 semaines)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div id="imageModal" class="modal hidden">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="img01" alt="Image en grand">
+    </div>
+</body>
+</html>
